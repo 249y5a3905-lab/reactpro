@@ -1,0 +1,22 @@
+
+.nav {
+  background-color: #dc2eb0;
+
+  color:black;
+  
+  padding: 30px 60px;
+  
+}
+.n{
+  display: flex;
+  justify-content: right;
+}
+.A{
+  background-color: aqua;
+}
+.A{
+  background-image: url();
+}
+.ab{
+  background-color: beige;
+}
